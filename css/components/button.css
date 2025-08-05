@@ -1,0 +1,21 @@
+
+/* css/button.css */
+/* Lien dans la card */
+.card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+/* Icone rouge avec hover vert */
+.icon i {
+  font-size: 3rem;
+  color: #a83232;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.card:hover .icon i {
+  color: #3f8a3f; 
+}
